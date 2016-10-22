@@ -3,4 +3,5 @@ Add it in the routes file:
 Add a new function in the controllers file:
 App/http/controllers/homecontrollers.php
 
-Create a new page with the extension .blade.php
+Create a new page in the folder:
+resources/views/ with the extension .blade.php
